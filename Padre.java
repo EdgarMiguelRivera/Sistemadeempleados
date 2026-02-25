@@ -9,6 +9,7 @@ public class Padre{
     }
 
     public void mostrarInfo(){
+        System.out.println("Padre ");
         System.out.println("Nombre "+this.nombre);
         System.out.println("Salario "+this.salario);
     }
