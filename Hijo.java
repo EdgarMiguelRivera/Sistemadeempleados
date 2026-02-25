@@ -1,7 +1,7 @@
 public class Hijo extends Padre{
-    protected String bono;
+    protected int bono;
 
-    public Hijo(String nombre,String salario,String bono){
+    public Hijo(String nombre,int salario,int bono){
         super(nombre,salario);
         this.bono=bono;
     }
@@ -13,5 +13,6 @@ public class Hijo extends Padre{
         System.out.println("Nombre "+this.nombre);
         System.out.println("Salario "+this.salario);
         System.out.println("Bono "+this.bono);
+        System.out.println("Salario final "+(this.bono+this.salario));
     }
 }
